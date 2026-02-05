@@ -1,0 +1,19 @@
+[34m?[39m [1mSelect the WEB app to get the configuration data:[22m
+[36m> TAP System - 1:903905528344:web:2045e197c8a9bac3bb516d (WEB)[39m
+  TAP System - 1:903905528344:web:811746fda43ac89ebb516d (WEB)
+
+[1m↑↓[22m [2mnavigate[22m[2m • [22m[1m⏎[22m [2mselect[22m[?25l[23G[2K[1A[2K[1A[2K[1A[2K[1A[2K[G[32m√[39m [1mSelect the WEB app to get the configuration data:[22m [36mTAP System - [39m
+[36m1:903905528344:web:2045e197c8a9bac3bb516d (WEB)[39m[1A[113G[1B
+[?25h- Downloading configuration data of your Firebase WEB app
+√ Downloading configuration data of your Firebase WEB app
+{
+  "projectId": "comercial-cleaner",
+  "appId": "1:903905528344:web:2045e197c8a9bac3bb516d",
+  "storageBucket": "comercial-cleaner.firebasestorage.app",
+  "apiKey": "AIzaSyAdw2RulO-5gJpUfqY_Zm2dfa2SoiwGG54",
+  "authDomain": "comercial-cleaner.firebaseapp.com",
+  "messagingSenderId": "903905528344",
+  "measurementId": "G-GGN0GB39C7",
+  "projectNumber": "903905528344",
+  "version": "2"
+}

@@ -1,0 +1,6 @@
+@echo off
+echo Fetching API Keys...
+call "node_modules\.bin\firebase.cmd" apps:sdkconfig web --project comercial-cleaner > keys.txt 2>&1
+echo Done. Opening file...
+notepad keys.txt
+pause

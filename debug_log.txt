@@ -1,0 +1,6 @@
+
+> tap-course-progress-system@0.0.0 deploy
+> firebase deploy --project content-pm-3920a
+
+
+[1m[31mError:[39m[22m Failed to get Firebase project content-pm-3920a. Please make sure the project exists and your account has permission to access it.
